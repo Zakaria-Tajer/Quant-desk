@@ -1,0 +1,14 @@
+server:
+  port: 8081
+  staticDir: "./web"
+
+analytics:
+  dataSource: "cboe"
+  dataDir: "./data/eod" # Directory containing CSV files in CBOE format
+  frontMonthOnly: true
+  gexMultiplier: 100 # Contract multiplier (ES=50, SPX=100)
+  topLevelsCount: 3 # How many support/resistance levels to show
+  oiClusterThreshold: 2.0 # Multiplier for OI cluster detection (2x median)
+
+logging:
+  level: "info" # debug, info, warn, error

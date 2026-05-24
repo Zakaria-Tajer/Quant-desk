@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+
+# Compiled binary
+server
+
+# Python virtual environments
+venv/
+macro-research/.venv/
+macro-research/
+
+# Personal data
+screenshots_upload/
+
+# Config with provider-specific API endpoints
+config/futures.json
+
+# Scripts
+scripts/
